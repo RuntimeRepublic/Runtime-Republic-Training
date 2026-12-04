@@ -11,6 +11,7 @@ proposed project in the Legislative-Manager repository.
 |---|---|---|---|
 | 01 | [A Safe Harbor for Working in the Open](01-a-safe-harbor-for-working-in-the-open/lesson.md) | Approved | Done |
 | 02 | [Fingerprints on Every Page](02-fingerprints-on-every-page/lesson.md) | Approved | Done |
+| 03 | [When the Bills Passed: A Year with the Miller Family](03-a-year-with-the-miller-family/lesson.md) | Draft | Pending |
 
 Facts behind each lesson: [SOURCES.md](../../SOURCES.md).
 
