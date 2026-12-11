@@ -1,8 +1,20 @@
 # How Puritans Would React to the Kansas Tax System
 
-> **Disclaimer:** For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
+![How Puritans Would React to the Kansas Tax System](../../../Images/agentic-puritan-revival/02-puritans-and-the-kansas-tax-system.png)
 
-*(Pattern applied from the Agentic Puritan Revival thesis)*
+Course: Agentic Puritan Revival
+Lesson: 02 of 06
+Status: Review
+Runtime: about 4 minutes
+Image: 02-puritans-and-the-kansas-tax-system.png
+Podcast: Not recorded
+Sources: None
+Approved by: —
+License: CC BY 4.0
+Audience: Citizens interested in faith, liberty and self-government
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
+
+---
 
 Puritans would measure the Kansas tax system by one test: does it escape elite capture of the standard, or does it invite human devices to become binding?
 
@@ -21,3 +33,15 @@ Puritans under the Clarendon Code did not wait for captured institutions to refo
 The practical outcome they would seek is the same one they produced under exclusion: capacity that does not depend on the continued goodwill of captured institutions. Commercial activity, household budgeting, and local association would continue under a clear rule rather than under the annual devices of appraisers and boards. Authority would be treated as derived from the written standard, not original in the officials who administer it.
 
 This is not a claim that every current Kansas official lacks principle, nor that the transition would be costless. It is the application of the Puritan measure: escape from elite capture of the standard, ordered agency under a fixed rule, and the construction of parallel capacity when the official system treats silence as a license to invent binding requirements. The thesis tests whether that pattern can again produce ordered liberty that does not depend on the imaginations of those who hold power. Applied to Kansas taxes, the first step is to write the limit so that no board can quietly rewrite it.
+
+<!-- series-navigation: start -->
+
+---
+
+### Continue reading
+
+[← Previous essay](../01-agentic-puritan-revival/lesson.md) · [Series index](../README.md) · [Next essay →](../03-puritans-and-communism/lesson.md)
+
+[All series in this repository](../../README.md) · [Repository home](../../../README.md)
+
+<!-- series-navigation: end -->

@@ -1,6 +1,20 @@
 # Agentic Puritan Revival
 
-> **Disclaimer:** For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
+![Agentic Puritan Revival](../../../Images/agentic-puritan-revival/01-agentic-puritan-revival.png)
+
+Course: Agentic Puritan Revival
+Lesson: 01 of 06
+Status: Review
+Runtime: about 5 minutes
+Image: 01-agentic-puritan-revival.png
+Podcast: Not recorded
+Sources: Westminster Confession of Faith (1646); Westminster Larger and Shorter Catechisms (1647)
+Approved by: —
+License: CC BY 4.0
+Audience: Citizens interested in faith, liberty and self-government
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
+
+---
 
 ## One-Page Thesis
 
@@ -27,3 +41,15 @@ The claim is practical. Puritans were not consistent on every point, and New Eng
 ## Relation to Runtime Republic / AGCL
 
 Control documents remain the authority. Training materials (lessons, essays) teach the pattern; they do not invent or expand the standard. The measure of liberty is escape from elite capture of the standard itself.
+
+<!-- series-navigation: start -->
+
+---
+
+### Continue reading
+
+[Series index](../README.md) · [Next essay →](../02-puritans-and-the-kansas-tax-system/lesson.md)
+
+[All series in this repository](../../README.md) · [Repository home](../../../README.md)
+
+<!-- series-navigation: end -->

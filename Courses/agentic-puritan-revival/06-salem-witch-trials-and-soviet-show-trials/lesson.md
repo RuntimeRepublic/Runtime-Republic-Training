@@ -1,8 +1,20 @@
 # Stark Contrast: The Salem Witch Trials and the Soviet Show Trials
 
-> **Disclaimer:** For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
+![Stark Contrast: The Salem Witch Trials and the Soviet Show Trials](../../../Images/agentic-puritan-revival/06-salem-witch-trials-and-soviet-show-trials.png)
 
-*(Approximately 7 minutes when read aloud)*
+Course: Agentic Puritan Revival
+Lesson: 06 of 06
+Status: Review
+Runtime: about 7 minutes
+Image: 06-salem-witch-trials-and-soviet-show-trials.png
+Podcast: Not recorded
+Sources: None
+Approved by: —
+License: CC BY 4.0
+Audience: Citizens interested in faith, liberty and self-government
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
+
+---
 
 Both were trials of hidden enemies. Both ran on accusation and confession. Both killed innocent people. On the surface they look like the same failure in two different centuries. They are not. One was a breach of a fixed standard that was later corrected by returning to that standard. The other was the ordinary working of a system in which the people who held power were the standard. The difference is the one that separates elite capture as a failure from elite capture as a method of rule.
 
@@ -55,3 +67,15 @@ The Soviet system had no such standard. The party wrote the rule, interpreted th
 The lesson is not that the Puritans were innocent. They were not, and their failure should be told plainly. The lesson is that a fixed standard above those who rule does not prevent every injustice, but it makes correction possible. Salem shows elite capture breaking out and then being reversed by the standard it had violated. Moscow shows what happens when there is no standard left to reverse it.
 
 The modern extension of the Puritan pattern treats control documents as that fixed standard. Lessons teach; the standard rules. Success is measured by whether participants can detect a deviation, appeal to the written rule, and correct course, even when the people who made the mistake are the people in charge.
+
+<!-- series-navigation: start -->
+
+---
+
+### Continue reading
+
+[← Previous essay](../05-puritans-and-the-kansas-republican-party/lesson.md) · [Series index](../README.md)
+
+[All series in this repository](../../README.md) · [Repository home](../../../README.md)
+
+<!-- series-navigation: end -->
