@@ -13,6 +13,7 @@ Approved by: —
 License: CC BY 4.0
 Audience: Teens and adults; follows Parts 1 to 5
 Image header: Writing Law Like Code | GitHub for Everyone • Bonus 1
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
 
 ---
 

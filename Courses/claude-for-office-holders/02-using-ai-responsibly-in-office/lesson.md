@@ -12,6 +12,7 @@ Sources: None
 Approved by: —
 License: CC BY 4.0
 Audience: Elected office holders and candidates: state legislators, county commissioners, city council and school board members
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
 
 ---
 

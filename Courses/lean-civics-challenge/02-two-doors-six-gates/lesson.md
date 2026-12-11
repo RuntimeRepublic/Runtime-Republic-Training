@@ -10,6 +10,7 @@ Sources: None
 Approved by: —
 License: CC BY 4.0
 Audience: Existing civic groups and new teams deciding how to join
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
 
 ---
 

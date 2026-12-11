@@ -1,9 +1,9 @@
 CONTROL 05 — Lesson Standard & Approval Workflow
 
-Version: 1.3
-Date: 2026-11-01
+Version: 1.4
+Date: 2026-12-11
 Status: Draft — pending Human Engineer approval
-Change: 1.3 keeps images in `Images/<course>/` instead of the lesson folder (§3, §5, §7). 1.2 offers three lesson lengths per series: Short, Standard and Long (§6), at the Human Engineer's request. 1.1 showed the supporting image at the top of the lesson page (§3, §5, §7).
+Change: 1.4 adds a required `Disclaimer:` header line (§3, §7) at the Human Engineer's request. 1.3 keeps images in `Images/<course>/` instead of the lesson folder (§3, §5, §7). 1.2 offers three lesson lengths per series: Short, Standard and Long (§6), at the Human Engineer's request. 1.1 showed the supporting image at the top of the lesson page (§3, §5, §7).
 Project: Runtime-Republic Training
 
 ---
@@ -41,6 +41,7 @@ Podcast: Not recorded | Recorded <YYYY-MM-DD>
 Sources: None | <links to the canonical control documents the lesson teaches>
 Approved by: — | <name>, <YYYY-MM-DD>
 License: CC BY 4.0
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
 
 ---
 ```
@@ -118,6 +119,7 @@ Lessons become podcasts, so they are written to be heard:
 | Approved or later with `Approved by: —` | `check-lessons.sh` fails |
 | Narrated or later with `Podcast: Not recorded` | `check-lessons.sh` fails |
 | Lesson folder not named `NN-lowercase-title` | `check-lessons.sh` fails |
+| `Disclaimer:` header line missing | `check-lessons.sh` fails |
 
 ---
 

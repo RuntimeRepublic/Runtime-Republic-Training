@@ -10,6 +10,7 @@ Sources: https://github.com/RuntimeRepublic/Legislative-Manager/pull/39
 Approved by: —
 License: CC BY 4.0
 Audience: Kansas families; an imagined look at five model drafts in the Legislative-Manager repository
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
 
 ---
 

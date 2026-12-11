@@ -1,5 +1,7 @@
 # Stark Contrast: Puritans and Communism
 
+> **Disclaimer:** For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
+
 *(Approximately 7 minutes when read aloud)*
 
 One group treated a fixed standard as something elites could not rewrite. The other treated the standard itself as something elites could revise at will. The difference is not minor. It is the difference between ordered agency that survives pressure and systems that collapse under their own capture.

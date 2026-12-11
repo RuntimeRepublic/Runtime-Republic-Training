@@ -12,6 +12,7 @@ Sources: 2026 Social Security and Medicare Trustees Reports (https://www.ssa.gov
 Approved by: —
 License: CC BY 4.0
 Audience: Team treasurers, admins and members
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
 
 ---
 

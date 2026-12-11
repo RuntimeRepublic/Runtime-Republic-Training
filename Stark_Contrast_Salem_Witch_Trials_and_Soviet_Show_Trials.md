@@ -1,5 +1,7 @@
 # Stark Contrast: The Salem Witch Trials and the Soviet Show Trials
 
+> **Disclaimer:** For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
+
 *(Approximately 7 minutes when read aloud)*
 
 Both were trials of hidden enemies. Both ran on accusation and confession. Both killed innocent people. On the surface they look like the same failure in two different centuries. They are not. One was a breach of a fixed standard that was later corrected by returning to that standard. The other was the ordinary working of a system in which the people who held power were the standard. The difference is the one that separates elite capture as a failure from elite capture as a method of rule.

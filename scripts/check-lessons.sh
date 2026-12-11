@@ -51,7 +51,7 @@ for lesson in "$dir"/*/*/lesson.md; do
   fi
 
   missing=0
-  for key in Course Lesson Status Runtime Image Podcast Sources "Approved by" License; do
+  for key in Course Lesson Status Runtime Image Podcast Sources "Approved by" License Disclaimer; do
     if [[ -z "$(field "$key" "$lesson")" ]]; then
       fail "$rel — missing header line '$key:'"
       missing=1

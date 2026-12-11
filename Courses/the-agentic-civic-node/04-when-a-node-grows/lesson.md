@@ -12,6 +12,7 @@ Sources: None
 Approved by: James A. Hodges, 2026-11-05
 License: CC BY 4.0
 Audience: Citizens and groups starting or growing an Agentic Civic Node
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
 
 ---
 
