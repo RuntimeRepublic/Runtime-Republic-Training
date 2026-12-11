@@ -4,12 +4,12 @@
 
 Course: Agentic Puritan Revival
 Lesson: 01 of 06
-Status: Review
+Status: Approved
 Runtime: about 5 minutes
 Image: 01-agentic-puritan-revival.png
 Podcast: Not recorded
 Sources: Westminster Confession of Faith (1646); Westminster Larger and Shorter Catechisms (1647)
-Approved by: —
+Approved by: James A. Hodges, 2026-12-11
 License: CC BY 4.0
 Audience: Citizens interested in faith, liberty and self-government
 Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
