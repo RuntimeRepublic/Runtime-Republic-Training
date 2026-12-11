@@ -8,6 +8,7 @@ Status: Review
 Runtime: about 3 minutes
 Image: 01-clean-house-first.png
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: —
 License: CC BY 4.0

@@ -8,6 +8,7 @@ Status: Draft
 Runtime: about 11 minutes
 Image: 01-where-the-talking-happens.png
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: —
 License: CC BY 4.0

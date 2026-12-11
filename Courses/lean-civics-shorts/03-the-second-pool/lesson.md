@@ -6,6 +6,7 @@ Status: Draft
 Runtime: about 1 minute
 Image: Pending
 Podcast: Not recorded
+Video: Not made
 Sources: Virginia Statute for Religious Freedom (1786); AGCL plan/01_tax_trap.md; Every Dollar in the Open, lesson 03
 Approved by: —
 License: CC BY 4.0

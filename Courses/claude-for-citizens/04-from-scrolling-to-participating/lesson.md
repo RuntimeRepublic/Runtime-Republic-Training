@@ -8,6 +8,7 @@ Status: Draft
 Runtime: about 6 minutes
 Image: 04-from-scrolling-to-participating.png
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: —
 License: CC BY 4.0

@@ -15,6 +15,7 @@ passed=0
 failed=0
 
 # write_lesson <folder> <status> <image> <podcast> <approved> [omit-key]
+# Set VIDEO to change the Video: line (default "Not made").
 write_lesson() {
   local d="$tmp/Courses/test-course/$1"
   mkdir -p "$d"
@@ -28,6 +29,7 @@ write_lesson() {
     echo "Runtime: about 6 minutes"
     echo "Image: $3"
     echo "Podcast: $4"
+    [[ "${6:-}" != "Video" ]] && echo "Video: ${VIDEO:-Not made}"
     echo "Sources: None"
     echo "Approved by: $5"
     echo "License: CC BY 4.0"
@@ -107,6 +109,30 @@ write_lesson 01-old-link Approved image.png "Not recorded" "Human Engineer, 2026
 mkdir -p "$tmp/Images/test-course" && touch "$tmp/Images/test-course/image.png"
 sed -i.bak 's#](../../../Images/test-course/image.png)#](image.png)#' "$tmp/Courses/test-course/01-old-link/lesson.md" && rm -f "$tmp/Courses/test-course/01-old-link/lesson.md.bak"
 expect fail test_headerLinksOldLocation_fails
+
+write_lesson 01-no-video Draft Pending "Not recorded" "—" Video
+expect fail test_missingVideoLine_fails
+
+SP="Recorded 2026-12-11 · https://open.spotify.com/episode/abc123"
+VIDEO="YouTube https://www.youtube.com/watch?v=abc123" write_lesson 01-published Published image.png "$SP" "Human Engineer, 2026-10-30"
+mkdir -p "$tmp/Images/test-course" && touch "$tmp/Images/test-course/image.png"
+expect pass test_publishedWithSpotifyAndYouTube_passes
+
+VIDEO="YouTube https://youtu.be/abc123 · Rumble https://rumble.com/v123" write_lesson 01-published-rumble Published image.png "$SP" "Human Engineer, 2026-10-30"
+mkdir -p "$tmp/Images/test-course" && touch "$tmp/Images/test-course/image.png"
+expect pass test_publishedWithRumbleToo_passes
+
+VIDEO="YouTube https://www.youtube.com/watch?v=abc123" write_lesson 01-no-spotify Published image.png "Recorded 2026-12-11" "Human Engineer, 2026-10-30"
+mkdir -p "$tmp/Images/test-course" && touch "$tmp/Images/test-course/image.png"
+expect fail test_publishedWithoutSpotify_fails
+
+write_lesson 01-no-youtube Published image.png "$SP" "Human Engineer, 2026-10-30"
+mkdir -p "$tmp/Images/test-course" && touch "$tmp/Images/test-course/image.png"
+expect fail test_publishedWithoutYouTube_fails
+
+VIDEO="Rumble https://rumble.com/v123" write_lesson 01-rumble-only Published image.png "$SP" "Human Engineer, 2026-10-30"
+mkdir -p "$tmp/Images/test-course" && touch "$tmp/Images/test-course/image.png"
+expect fail test_publishedWithRumbleOnly_fails
 
 echo
 echo "$passed passed, $failed failed."

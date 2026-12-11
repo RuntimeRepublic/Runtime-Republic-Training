@@ -8,6 +8,7 @@ Status: Approved
 Runtime: about 12 minutes
 Image: 01-a-safe-harbor-for-working-in-the-open.png
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: James A. Hodges, 2026-10-30
 License: CC BY 4.0

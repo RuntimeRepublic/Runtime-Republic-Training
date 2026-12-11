@@ -8,6 +8,7 @@ Status: Review
 Runtime: about 6 minutes
 Image: 01-laying-a-new-foundation.png
 Podcast: Not recorded
+Video: Not made
 Sources: Article I, Section 9, Clause 7, U.S. Constitution; AGCL plan/02_revenue_sharing.md
 Approved by: —
 License: CC BY 4.0

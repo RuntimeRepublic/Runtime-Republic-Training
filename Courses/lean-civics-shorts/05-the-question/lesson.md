@@ -6,6 +6,7 @@ Status: Draft
 Runtime: about 1 minute
 Image: Pending
 Podcast: Not recorded
+Video: Not made
 Sources: 2026 Social Security and Medicare Trustees Reports (https://www.ssa.gov/OACT/TRSUM/); Flemming v. Nestor, 363 U.S. 603 (1960); AGCL plan/05_1_power_72.md, plan/04_social_security_gold.md; Every Dollar in the Open, lesson 05
 Approved by: —
 License: CC BY 4.0

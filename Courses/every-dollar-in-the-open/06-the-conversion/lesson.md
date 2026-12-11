@@ -8,6 +8,7 @@ Status: Review
 Runtime: about 6 minutes
 Image: 06-the-conversion.png
 Podcast: Not recorded
+Video: Not made
 Sources: Article I, Section 10, U.S. Constitution; AGCL plan/04_social_security_gold.md, plan/10_health_plan.md; H.R. 25 (FairTax Act)
 Approved by: —
 License: CC BY 4.0

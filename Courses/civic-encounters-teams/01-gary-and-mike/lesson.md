@@ -8,6 +8,7 @@ Status: Review
 Runtime: about 7 minutes
 Image: 01-gary-and-mike.png
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: —
 License: CC BY 4.0

@@ -8,6 +8,7 @@ Status: Draft
 Runtime: about 5 minutes
 Image: 04-meeting-citizens.png
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: —
 License: CC BY 4.0

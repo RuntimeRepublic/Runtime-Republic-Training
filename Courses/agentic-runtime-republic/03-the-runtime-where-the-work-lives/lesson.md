@@ -8,6 +8,7 @@ Status: Review
 Runtime: about 4 minutes
 Image: 03-the-runtime-where-the-work-lives.png
 Podcast: Not recorded
+Video: Not made
 Sources: [AGCL Control Documents](https://github.com/RuntimeRepublic/AGCL-Control-Documents)
 Approved by: —
 License: CC BY 4.0

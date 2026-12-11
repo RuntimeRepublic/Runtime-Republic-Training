@@ -8,6 +8,7 @@ Status: Review
 Runtime: about 6 minutes
 Image: 04-one-chance-to-spend-it-right.png
 Podcast: Not recorded
+Video: Not made
 Sources: Hamilton, Report on Public Credit (1790); AGCL plan/05_1_power_72.md
 Approved by: —
 License: CC BY 4.0

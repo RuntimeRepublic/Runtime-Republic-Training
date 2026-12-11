@@ -8,6 +8,7 @@ Status: Approved
 Runtime: about 5 minutes
 Image: 03-puritans-and-communism.png
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: James A. Hodges, 2026-12-11
 License: CC BY 4.0
