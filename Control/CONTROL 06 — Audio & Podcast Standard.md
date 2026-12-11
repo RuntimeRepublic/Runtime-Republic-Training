@@ -1,8 +1,9 @@
 CONTROL 06 — Audio & Podcast Standard
 
-Version: 1.0
-Date: 2026-10-31
+Version: 1.1
+Date: 2026-12-11
 Status: Draft — pending Human Engineer approval
+Change: 1.1 fills the §3.7 route: episodes go to the existing Spotify for Creators show "BlueprintLiberty.com — Exit Points: Building the Runtime Republic" (Human Engineer, 2026-12-11).
 Project: Runtime-Republic Training
 
 <!--
@@ -107,7 +108,10 @@ pull request the Human Engineer merges.
 
 26. Player pages and the podcast feed (`podcast.xml`) are served by GitHub Pages from `docs/`.
 27. Only merged narrations appear in the feed.
-28. Route: {{FILL: A — dedicated show from the RSS feed, or B — episode kit uploaded to one of the two existing Spotify for Creators shows (name the show)}}.
+28. Route: B — an episode kit is uploaded to the existing Spotify for Creators show
+    "BlueprintLiberty.com — Exit Points: Building the Runtime Republic". The other show,
+    "UNBKE — The Operational Knowledge Engine", is not used for lessons. The Spotify episode
+    link goes on the lesson's `Podcast:` line, which CONTROL 05 §4 requires before Published.
 29. Every show description, and {{FILL: outro wording, or "no outro"}}, states that the
     episode is narrated by an AI voice.
 30. RuntimeRepublic.com and BlueprintLiberty.com carry episodes by {{FILL: how the two sites show episodes — embed the player page, link the feed, or other}}.
