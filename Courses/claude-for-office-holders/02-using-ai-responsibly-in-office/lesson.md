@@ -8,6 +8,7 @@ Status: Draft
 Runtime: about 5 and a half minutes
 Image: 02-using-ai-responsibly.png
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: —
 License: CC BY 4.0

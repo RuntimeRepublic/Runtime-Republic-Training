@@ -6,6 +6,7 @@ Status: Draft
 Runtime: about 1 minute
 Image: Pending
 Podcast: Not recorded
+Video: Not made
 Sources: Article I, Section 10, U.S. Constitution; AGCL plan/04_social_security_gold.md; Every Dollar in the Open, lesson 06
 Approved by: —
 License: CC BY 4.0

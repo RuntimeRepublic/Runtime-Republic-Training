@@ -6,6 +6,7 @@ Status: Draft
 Runtime: about 2 minutes
 Image: Pending
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: —
 License: CC BY 4.0

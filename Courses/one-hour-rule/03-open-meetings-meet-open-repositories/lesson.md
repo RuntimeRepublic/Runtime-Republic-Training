@@ -8,6 +8,7 @@ Status: Approved
 Runtime: about 3 minutes
 Image: 03-open-meetings-meet-open-repositories.png
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: James A. Hodges, 2026-10-30
 License: CC BY 4.0

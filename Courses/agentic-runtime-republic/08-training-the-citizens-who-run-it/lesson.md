@@ -8,6 +8,7 @@ Status: Review
 Runtime: about 3 minutes
 Image: 08-training-the-citizens-who-run-it.png
 Podcast: Not recorded
+Video: Not made
 Sources: [AGCL Control Documents](https://github.com/RuntimeRepublic/AGCL-Control-Documents)
 Approved by: —
 License: CC BY 4.0

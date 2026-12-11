@@ -8,6 +8,7 @@ Status: Review
 Runtime: about 5 minutes
 Image: 09-the-honest-risks-and-the-real-test.png
 Podcast: Not recorded
+Video: Not made
 Sources: [AGCL Control Documents](https://github.com/RuntimeRepublic/AGCL-Control-Documents)
 Approved by: —
 License: CC BY 4.0

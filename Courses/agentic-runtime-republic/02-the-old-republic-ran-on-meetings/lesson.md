@@ -8,6 +8,7 @@ Status: Review
 Runtime: about 2 minutes
 Image: 02-the-old-republic-ran-on-meetings.png
 Podcast: Not recorded
+Video: Not made
 Sources: [AGCL Control Documents](https://github.com/RuntimeRepublic/AGCL-Control-Documents)
 Approved by: —
 License: CC BY 4.0

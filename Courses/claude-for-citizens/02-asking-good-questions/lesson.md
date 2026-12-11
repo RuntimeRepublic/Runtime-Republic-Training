@@ -8,6 +8,7 @@ Status: Draft
 Runtime: about 5 minutes
 Image: 02-asking-good-questions.png
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: —
 License: CC BY 4.0

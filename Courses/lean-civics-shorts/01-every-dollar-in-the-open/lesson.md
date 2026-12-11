@@ -6,6 +6,7 @@ Status: Draft
 Runtime: about 1 minute
 Image: Pending
 Podcast: Not recorded
+Video: Not made
 Sources: Article I, Section 9, Clause 7, U.S. Constitution; AGCL plan/02_revenue_sharing.md; Every Dollar in the Open, lesson 01; Lean Civics Challenge goal of paying off the national debt by 2076 (Human Engineer, 2026-11-18)
 Approved by: —
 License: CC BY 4.0

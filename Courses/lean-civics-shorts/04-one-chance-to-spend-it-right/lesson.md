@@ -6,6 +6,7 @@ Status: Draft
 Runtime: about 1 minute
 Image: Pending
 Podcast: Not recorded
+Video: Not made
 Sources: Hamilton, Report on Public Credit (1790); AGCL plan/05_1_power_72.md; Every Dollar in the Open, lesson 04
 Approved by: —
 License: CC BY 4.0

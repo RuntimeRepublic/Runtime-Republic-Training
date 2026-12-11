@@ -8,6 +8,7 @@ Status: Review
 Runtime: about 6 minutes
 Image: 03-the-second-pool.png
 Podcast: Not recorded
+Video: Not made
 Sources: Virginia Statute for Religious Freedom (1786); AGCL plan/01_tax_trap.md
 Approved by: —
 License: CC BY 4.0

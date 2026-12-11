@@ -8,6 +8,7 @@ Status: Draft
 Runtime: about 6 minutes
 Image: 01-distinctions-without-operational-consequence.jpg
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: —
 License: CC BY 4.0

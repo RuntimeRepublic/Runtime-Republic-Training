@@ -8,6 +8,7 @@ Status: Draft
 Runtime: about 5 and a half minutes
 Image: 01-from-turing-to-your-kitchen-table.png
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: —
 License: CC BY 4.0

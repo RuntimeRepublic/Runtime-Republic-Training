@@ -8,6 +8,7 @@ Status: Review
 Runtime: about 3 minutes
 Image: 02-reading-a-repository-with-claude.png
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: —
 License: CC BY 4.0

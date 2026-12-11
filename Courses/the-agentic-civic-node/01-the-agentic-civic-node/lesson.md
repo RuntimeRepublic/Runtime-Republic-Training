@@ -8,6 +8,7 @@ Status: Draft
 Runtime: about 6 minutes
 Image: 01-the-agentic-civic-node.png
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: James A. Hodges, 2026-11-05
 License: CC BY 4.0

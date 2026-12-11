@@ -6,6 +6,7 @@ Status: Draft
 Runtime: about 1 minute
 Image: Pending
 Podcast: Not recorded
+Video: Not made
 Sources: The Federalist No. 45; Every Dollar in the Open, lesson 02
 Approved by: —
 License: CC BY 4.0

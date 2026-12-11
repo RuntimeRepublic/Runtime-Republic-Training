@@ -8,6 +8,7 @@ Status: Draft
 Runtime: about 7 and a half minutes
 Image: 07-the-signal.png
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: —
 License: CC BY 4.0

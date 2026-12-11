@@ -8,6 +8,7 @@ Status: Approved
 Runtime: about 3 minutes
 Image: 01-a-bill-should-never-exist-in-the-dark.png
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: James A. Hodges, 2026-10-30
 License: CC BY 4.0

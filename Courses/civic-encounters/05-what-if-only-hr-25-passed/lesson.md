@@ -6,6 +6,7 @@ Status: Draft
 Runtime: about 6 minutes
 Image: Pending
 Podcast: Not recorded
+Video: Not made
 Sources: [AGCL Control Documents](https://github.com/RuntimeRepublic/AGCL-Control-Documents) · [H.R. 25 bill text](https://www.govinfo.gov/content/pkg/BILLS-119hr25ih/xhtml/BILLS-119hr25ih.html)
 Approved by: —
 License: CC BY 4.0

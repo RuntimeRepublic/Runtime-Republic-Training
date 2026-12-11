@@ -8,6 +8,7 @@ Status: Approved
 Runtime: about 5 minutes
 Image: 01-agentic-puritan-revival.png
 Podcast: Not recorded
+Video: Not made
 Sources: Westminster Confession of Faith (1646); Westminster Larger and Shorter Catechisms (1647)
 Approved by: James A. Hodges, 2026-12-11
 License: CC BY 4.0

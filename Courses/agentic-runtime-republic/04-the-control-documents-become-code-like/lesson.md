@@ -8,6 +8,7 @@ Status: Review
 Runtime: about 4 minutes
 Image: 04-the-control-documents-become-code-like.png
 Podcast: Not recorded
+Video: Not made
 Sources: [AGCL Control Documents](https://github.com/RuntimeRepublic/AGCL-Control-Documents)
 Approved by: —
 License: CC BY 4.0

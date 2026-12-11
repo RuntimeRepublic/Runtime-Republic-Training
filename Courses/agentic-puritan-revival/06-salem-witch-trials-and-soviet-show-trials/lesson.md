@@ -8,6 +8,7 @@ Status: Approved
 Runtime: about 7 minutes
 Image: 06-salem-witch-trials-and-soviet-show-trials.png
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: James A. Hodges, 2026-12-11
 License: CC BY 4.0

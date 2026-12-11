@@ -6,6 +6,7 @@ Status: Draft
 Runtime: about 8 minutes
 Image: Pending
 Podcast: Not recorded
+Video: Not made
 Sources: https://github.com/RuntimeRepublic/Legislative-Manager/pull/39
 Approved by: —
 License: CC BY 4.0

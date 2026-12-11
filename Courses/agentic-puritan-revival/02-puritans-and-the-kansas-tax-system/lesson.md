@@ -8,6 +8,7 @@ Status: Approved
 Runtime: about 4 minutes
 Image: 02-puritans-and-the-kansas-tax-system.png
 Podcast: Not recorded
+Video: Not made
 Sources: None
 Approved by: James A. Hodges, 2026-12-11
 License: CC BY 4.0
