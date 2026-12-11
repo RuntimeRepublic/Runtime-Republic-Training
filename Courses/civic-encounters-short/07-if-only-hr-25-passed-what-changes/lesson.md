@@ -9,6 +9,7 @@ Podcast: Not recorded
 Sources: None
 Approved by: —
 License: CC BY 4.0
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
 
 ---
 

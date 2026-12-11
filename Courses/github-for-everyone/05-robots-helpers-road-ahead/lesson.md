@@ -13,6 +13,7 @@ Approved by: —
 License: CC BY 4.0
 Audience: Ages 10 and up
 Image header: The Road Ahead | GitHub for Everyone • Part 5
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
 
 ---
 

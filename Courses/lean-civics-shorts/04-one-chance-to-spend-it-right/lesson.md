@@ -10,6 +10,7 @@ Sources: Hamilton, Report on Public Credit (1790); AGCL plan/05_1_power_72.md; E
 Approved by: —
 License: CC BY 4.0
 Audience: The public on YouTube Shorts and Facebook Reels
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
 
 ---
 

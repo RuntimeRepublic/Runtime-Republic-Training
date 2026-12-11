@@ -10,6 +10,7 @@ Sources: The Federalist No. 45; Every Dollar in the Open, lesson 02
 Approved by: —
 License: CC BY 4.0
 Audience: The public on YouTube Shorts and Facebook Reels
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
 
 ---
 

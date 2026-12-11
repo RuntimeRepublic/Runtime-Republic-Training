@@ -13,6 +13,7 @@ Approved by: James A. Hodges, 2026-10-30
 License: CC BY 4.0
 Audience: Elected office holders and candidates: state legislators, county commissioners, city council and school board members
 Image header: Using GitHub Without a Secret Meeting | Claude for Office Holders • Bonus
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
 
 ---
 

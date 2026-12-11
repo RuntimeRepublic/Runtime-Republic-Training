@@ -13,6 +13,7 @@ Approved by: —
 License: CC BY 4.0
 Audience: Teens and adults; follows Bonus Essay One
 Image header: The Signal | GitHub for Everyone • Bonus 2
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
 
 ---
 

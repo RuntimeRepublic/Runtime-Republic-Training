@@ -12,6 +12,7 @@ Sources: None
 Approved by: —
 License: CC BY 4.0
 Audience: Existing civic groups deciding whether to join as an org-level team
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
 
 ---
 

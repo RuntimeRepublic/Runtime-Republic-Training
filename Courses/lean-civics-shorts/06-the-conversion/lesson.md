@@ -10,6 +10,7 @@ Sources: Article I, Section 10, U.S. Constitution; AGCL plan/04_social_security_
 Approved by: —
 License: CC BY 4.0
 Audience: The public on YouTube Shorts and Facebook Reels
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
 
 ---
 
