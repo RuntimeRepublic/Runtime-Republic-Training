@@ -1,8 +1,20 @@
 # Stark Contrast: Puritans and Communism
 
-> **Disclaimer:** For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
+![Stark Contrast: Puritans and Communism](../../../Images/agentic-puritan-revival/03-puritans-and-communism.png)
 
-*(Approximately 7 minutes when read aloud)*
+Course: Agentic Puritan Revival
+Lesson: 03 of 06
+Status: Review
+Runtime: about 5 minutes
+Image: 03-puritans-and-communism.png
+Podcast: Not recorded
+Sources: None
+Approved by: —
+License: CC BY 4.0
+Audience: Citizens interested in faith, liberty and self-government
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
+
+---
 
 One group treated a fixed standard as something elites could not rewrite. The other treated the standard itself as something elites could revise at will. The difference is not minor. It is the difference between ordered agency that survives pressure and systems that collapse under their own capture.
 
@@ -19,3 +31,15 @@ The practical outcomes diverge under pressure. When official institutions were c
 The modern extension of the Puritan pattern treats control documents as the fixed standard. Tools, AI assistants, and collaborative workflows remain subordinate to it. Lessons teach; the standard rules. Success is measured by whether participants can act, detect deviation, and correct course without waiting for elite permission or accepting unauthorized additions. Elite capture is escaped when no human authority can silently rewrite the standard or treat its silence as a license to invent binding requirements.
 
 Communism offers no such escape. The standard is whatever the current leadership declares it to be. The Agentic Puritan Revival tests whether the older pattern—fixed standard, continuous accountability, voluntary association, and refusal of elite devices—can again produce ordered liberty that does not depend on the imaginations of those who hold power. The contrast is stark because one side treats the standard as non-capturable and the other treats capture of the standard as the ordinary means of rule. The difference is not abstract. It is the difference between systems that build capacity under exclusion and systems that require exclusion to maintain the capture.
+
+<!-- series-navigation: start -->
+
+---
+
+### Continue reading
+
+[← Previous essay](../02-puritans-and-the-kansas-tax-system/lesson.md) · [Series index](../README.md) · [Next essay →](../04-puritans-and-establishment-republicans/lesson.md)
+
+[All series in this repository](../../README.md) · [Repository home](../../../README.md)
+
+<!-- series-navigation: end -->

@@ -1,8 +1,20 @@
 # Stark Contrast: Puritans and Establishment Republicans
 
-> **Disclaimer:** For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
+![Stark Contrast: Puritans and Establishment Republicans](../../../Images/agentic-puritan-revival/04-puritans-and-establishment-republicans.png)
 
-*(Approximately 7 minutes when read aloud)*
+Course: Agentic Puritan Revival
+Lesson: 04 of 06
+Status: Review
+Runtime: about 4 minutes
+Image: 04-puritans-and-establishment-republicans.png
+Podcast: Not recorded
+Sources: None
+Approved by: —
+License: CC BY 4.0
+Audience: Citizens interested in faith, liberty and self-government
+Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
+
+---
 
 One group treated a fixed standard as something elites could not quietly rewrite. The other has repeatedly treated institutional continuity, donor consensus, and procedural norms as the effective standard—even when those norms diverge from the written rules they claim to defend. The difference is the same one that separates ordered agency from elite capture.
 
@@ -17,3 +29,15 @@ The practical outcomes diverge under pressure. When official institutions were c
 This is not a claim that every critic of Trump is identical, nor that every establishment figure lacks principle. It is a claim about the dominant pattern: one side treats the standard as non-capturable and builds capacity when the institutions are closed; the other treats capture of the practical standard as the ordinary means of maintaining position. The modern extension of the Puritan pattern treats control documents as the fixed standard. Lessons teach; the standard rules. Success is measured by whether participants can act, detect deviation, and correct course without waiting for elite permission or accepting unauthorized additions.
 
 The contrast is stark because one side measures liberty by escape from elite capture of the standard, and the other has repeatedly measured success by the preservation of the institutions that perform the capture. The difference is not abstract. It is the difference between systems that build capacity under exclusion and systems that require exclusion of disruptive majorities to maintain the existing order of authority.
+
+<!-- series-navigation: start -->
+
+---
+
+### Continue reading
+
+[← Previous essay](../03-puritans-and-communism/lesson.md) · [Series index](../README.md) · [Next essay →](../05-puritans-and-the-kansas-republican-party/lesson.md)
+
+[All series in this repository](../../README.md) · [Repository home](../../../README.md)
+
+<!-- series-navigation: end -->
