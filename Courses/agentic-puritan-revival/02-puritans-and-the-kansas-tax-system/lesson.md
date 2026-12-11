@@ -4,11 +4,11 @@
 
 Course: Agentic Puritan Revival
 Lesson: 02 of 06
-Status: Approved
+Status: Published
 Runtime: about 4 minutes
 Image: 02-puritans-and-the-kansas-tax-system.png
-Podcast: Not recorded
-Video: Not made
+Podcast: Recorded 2026-12-11 · https://open.spotify.com/episode/0Rk74ITXuWmrCp9fpQc41G
+Video: YouTube https://youtu.be/RpL-FkIdKjU
 Sources: None
 Approved by: James A. Hodges, 2026-12-11
 License: CC BY 4.0
