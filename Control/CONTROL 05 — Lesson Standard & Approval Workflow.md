@@ -1,9 +1,9 @@
 CONTROL 05 — Lesson Standard & Approval Workflow
 
-Version: 1.4
+Version: 1.5
 Date: 2026-12-11
 Status: Draft — pending Human Engineer approval
-Change: 1.4 adds a required `Disclaimer:` header line (§3, §7) at the Human Engineer's request. 1.3 keeps images in `Images/<course>/` instead of the lesson folder (§3, §5, §7). 1.2 offers three lesson lengths per series: Short, Standard and Long (§6), at the Human Engineer's request. 1.1 showed the supporting image at the top of the lesson page (§3, §5, §7).
+Change: 1.5 requires a Spotify podcast episode and a YouTube video before a lesson is Published, adds a `Video:` header line, and plans Rumble as a later step (§3, §4, §7), at the Human Engineer's request. 1.4 adds a required `Disclaimer:` header line (§3, §7) at the Human Engineer's request. 1.3 keeps images in `Images/<course>/` instead of the lesson folder (§3, §5, §7). 1.2 offers three lesson lengths per series: Short, Standard and Long (§6), at the Human Engineer's request. 1.1 showed the supporting image at the top of the lesson page (§3, §5, §7).
 Project: Runtime-Republic Training
 
 ---
@@ -11,7 +11,7 @@ Project: Runtime-Republic Training
 # 1. Purpose
 
 Defines what a lesson is, the header every lesson carries, and the steps a lesson
-passes through from first draft to published podcast.
+passes through from first draft to published podcast and video.
 
 ---
 
@@ -37,7 +37,8 @@ Lesson: <NN> of <total>
 Status: Draft | Review | Approved | Narrated | Published
 Runtime: about <N> minutes
 Image: Pending | <file name in Images/<course>/>
-Podcast: Not recorded | Recorded <YYYY-MM-DD>
+Podcast: Not recorded | Recorded <YYYY-MM-DD> | Recorded <YYYY-MM-DD> · <Spotify episode link>
+Video: Not made | YouTube <video link> | YouTube <video link> · Rumble <video link>
 Sources: None | <links to the canonical control documents the lesson teaches>
 Approved by: — | <name>, <YYYY-MM-DD>
 License: CC BY 4.0
@@ -64,7 +65,13 @@ Draft  →  Review  →  Approved  →  Narrated  →  Published
 | Review | Ready for the Human Engineer to read | Anyone, including AI | Header complete |
 | Approved | Text is final | Human Engineer only | Image present; `Approved by` filled |
 | Narrated | Podcast recorded from the approved text | Human Engineer only | Everything above; `Podcast: Recorded <date>` |
-| Published | Released on RuntimeRepublic.com and BlueprintLiberty.com | Human Engineer only | Everything above |
+| Published | Released on RuntimeRepublic.com and BlueprintLiberty.com, as a Spotify podcast episode, and with a supporting YouTube video | Human Engineer only | Everything above; a Spotify episode link (`https://open.spotify.com/…`) on the `Podcast:` line; a YouTube link (`https://www.youtube.com/…` or `https://youtu.be/…`) on the `Video:` line |
+
+Every lesson gets two delivery formats beyond the essay: a podcast on Spotify that reads the
+approved text word for word, and a supporting video on YouTube. A Rumble copy of the video is
+a later step: when it is posted, its link is added to the `Video:` line after the YouTube link.
+Rumble is not yet required for Published; making it required needs a version bump of this
+document.
 
 Changing the text of an Approved lesson sends it back to Review, and any recording
 made from the old text is withdrawn.
@@ -118,6 +125,9 @@ Lessons become podcasts, so they are written to be heard:
 | `Image:` names a file but the header does not show it | `check-lessons.sh` fails |
 | Approved or later with `Approved by: —` | `check-lessons.sh` fails |
 | Narrated or later with `Podcast: Not recorded` | `check-lessons.sh` fails |
+| Published without a Spotify episode link on the `Podcast:` line | `check-lessons.sh` fails |
+| Published without a YouTube link on the `Video:` line | `check-lessons.sh` fails |
+| `Video:` header line missing | `check-lessons.sh` fails |
 | Lesson folder not named `NN-lowercase-title` | `check-lessons.sh` fails |
 | `Disclaimer:` header line missing | `check-lessons.sh` fails |
 
@@ -138,6 +148,7 @@ lesson to Approved or later must be merged by the Human Engineer.
 
 • CONTROL 01 — Project Goal & Scope (authority of training material)
 • CONTROL 02 — Development Phase Plan (image standards, podcasts)
+• CONTROL 06 — Audio & Podcast Standard (how the Spotify episode is made and published)
 • CONTROL 04 — Repository Structure (where lessons live, naming)
 • CONTROL 08 — AI Development Interaction Protocol
 

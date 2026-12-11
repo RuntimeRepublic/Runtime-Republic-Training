@@ -51,7 +51,7 @@ for lesson in "$dir"/*/*/lesson.md; do
   fi
 
   missing=0
-  for key in Course Lesson Status Runtime Image Podcast Sources "Approved by" License Disclaimer; do
+  for key in Course Lesson Status Runtime Image Podcast Video Sources "Approved by" License Disclaimer; do
     if [[ -z "$(field "$key" "$lesson")" ]]; then
       fail "$rel — missing header line '$key:'"
       missing=1
@@ -62,6 +62,7 @@ for lesson in "$dir"/*/*/lesson.md; do
   status="$(field Status "$lesson")"
   image="$(field Image "$lesson")"
   podcast="$(field Podcast "$lesson")"
+  video="$(field Video "$lesson")"
   approved="$(field "Approved by" "$lesson")"
 
   # CONTROL 05 §5: once an image is named, the header must show it from Images/<course>/.
@@ -90,6 +91,16 @@ for lesson in "$dir"/*/*/lesson.md; do
 
   if [[ "$status" != "Approved" && "$podcast" == "Not recorded" ]]; then
     fail "$rel — Status $status needs 'Podcast: Recorded <date>'"
+  fi
+
+  # CONTROL 05 §4 (v1.5): Published needs the Spotify episode and the YouTube video.
+  if [[ "$status" == "Published" ]]; then
+    if [[ "$podcast" != *"https://open.spotify.com/"* ]]; then
+      fail "$rel — Status Published needs a Spotify episode link on the 'Podcast:' line"
+    fi
+    if [[ "$video" != *"https://www.youtube.com/"* && "$video" != *"https://youtu.be/"* ]]; then
+      fail "$rel — Status Published needs a YouTube link on the 'Video:' line"
+    fi
   fi
 done
 shopt -u nullglob
