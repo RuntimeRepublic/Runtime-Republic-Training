@@ -35,7 +35,7 @@ COMPLETED:
 - Reading the Draft course (Long length): Lessons 01–02 Approved by the Human Engineer (2026-10-30), with images
 - Claude and GitHub and ChatGPT and GitHub courses (Short length): 3 lessons each in Review, images pending
 - Phase 2 groundwork: CONTROL 06 Audio & Podcast Standard drafted; CONTROL 02 and 04 updated; audio.config.yml and pronunciations.yml added; .gitignore allows lesson.mp3 only
-- Agentic Puritan Revival course: the six root-level Puritan essays moved into 6 lessons in Review, with title-card images (2026-12-11)
+- Agentic Puritan Revival course: the six root-level Puritan essays moved into 6 lessons, Approved by the Human Engineer (2026-12-11), with title-card images
 
 NEXT:
 - Approve the Phase 0 CONTROL documents (exit gate, CONTROL 02 §2)
