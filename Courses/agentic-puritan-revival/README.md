@@ -11,7 +11,7 @@ Control documents remain the authority; these essays teach a pattern and do not 
 
 | # | Lesson | Status | Image |
 |---|---|---|---|
-| 01 | [Agentic Puritan Revival](01-agentic-puritan-revival/lesson.md) | Approved | Done |
+| 01 | [Agentic Puritan Revival](01-agentic-puritan-revival/lesson.md) | Published | Done |
 | 02 | [How Puritans Would React to the Kansas Tax System](02-puritans-and-the-kansas-tax-system/lesson.md) | Approved | Done |
 | 03 | [Stark Contrast: Puritans and Communism](03-puritans-and-communism/lesson.md) | Approved | Done |
 | 04 | [Stark Contrast: Puritans and Establishment Republicans](04-puritans-and-establishment-republicans/lesson.md) | Approved | Done |
