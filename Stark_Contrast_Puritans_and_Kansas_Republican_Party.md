@@ -1,5 +1,7 @@
 # Stark Contrast: Puritans and the Kansas Republican Party
 
+> **Disclaimer:** For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
+
 *(Approximately 7 minutes when read aloud)*
 
 One group treated a fixed standard as something elites could not quietly rewrite. The other has repeatedly treated party continuity, donor networks, and procedural control as the effective standard—even when those practices diverge from the written limits and platform language the party claims to defend. The difference is the same one that separates ordered agency from elite capture.

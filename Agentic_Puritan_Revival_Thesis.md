@@ -1,5 +1,7 @@
 # Agentic Puritan Revival
 
+> **Disclaimer:** For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
+
 ## One-Page Thesis
 
 An Agentic Puritan Revival recovers the Puritan practice of ordered agency under a fixed, revealed standard that cannot be captured by elites. Liberty in the open state is measured by the degree to which ideas, practices, and institutions escape elite capture. Elite capture occurs when human authorities add, subtract, or invent binding requirements beyond what the standard itself prescribes. The Regulative Principle of Worship, stated in the Westminster Confession of Faith, Larger Catechism, and Shorter Catechism, supplies the model.

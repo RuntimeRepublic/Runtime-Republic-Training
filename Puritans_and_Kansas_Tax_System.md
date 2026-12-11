@@ -1,5 +1,7 @@
 # How Puritans Would React to the Kansas Tax System
 
+> **Disclaimer:** For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date.
+
 *(Pattern applied from the Agentic Puritan Revival thesis)*
 
 Puritans would measure the Kansas tax system by one test: does it escape elite capture of the standard, or does it invite human devices to become binding?
