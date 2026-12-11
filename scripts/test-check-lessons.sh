@@ -31,6 +31,7 @@ write_lesson() {
     echo "Sources: None"
     echo "Approved by: $5"
     echo "License: CC BY 4.0"
+    [[ "${6:-}" != "Disclaimer" ]] && echo "Disclaimer: For entertainment and educational purposes only. Not legal or tax advice. Valid only as of the date approved or last checked; not valid after that date."
     echo
     echo "---"
     echo
@@ -65,6 +66,9 @@ expect pass test_narratedWithRecording_passes
 
 write_lesson 01-no-status Draft Pending "Not recorded" "—" Status
 expect fail test_missingHeaderLine_fails
+
+write_lesson 01-no-disclaimer Draft Pending "Not recorded" "—" Disclaimer
+expect fail test_missingDisclaimer_fails
 
 write_lesson 01-bad-status Finished Pending "Not recorded" "—"
 expect fail test_unknownStatus_fails
