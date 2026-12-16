@@ -1,12 +1,16 @@
 # AGCL — Node-Based Liberty Framework (NBLF)
 
-Status: Planned — no lessons yet
+Status: 1 lesson Approved
 
 Teaches the American Gold Contract for Liberty (AGCL): a structural framework to restore
 constitutional governance, property rights and economic clarity.
 
 Canonical source: [AGCL-Control-Documents](https://github.com/jhodges07/AGCL-Control-Documents).
 Lessons teach these documents; they never change them (CONTROL 01 §6).
+
+| # | Lesson | Status | Image |
+|---|---|---|---|
+| 01 | [Why All 14 Controls Matter](01-why-all-14-controls-matter/lesson.md) | Approved | Done |
 
 ## Source material lessons will draw on
 
