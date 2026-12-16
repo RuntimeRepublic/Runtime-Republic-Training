@@ -8,7 +8,7 @@ Status: Approved
 Runtime: about 6 minutes
 Image: 01-why-all-14-controls-matter.png
 Podcast: Not recorded
-Video: Not made
+Video: YouTube https://youtu.be/hyopfsZDxU0
 Sources: [AGCL-Control-Documents, Controls 000 and 00A–00M](https://github.com/RuntimeRepublic/AGCL-Control-Documents)
 Approved by: James A. Hodges, 2026-12-15
 License: CC BY 4.0
