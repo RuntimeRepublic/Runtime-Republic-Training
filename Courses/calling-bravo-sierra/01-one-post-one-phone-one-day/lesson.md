@@ -3,7 +3,7 @@
 ![One Post, One Phone, One Day](../../../Images/calling-bravo-sierra/01-one-post-one-phone-one-day.png)
 
 Course: Calling Bravo Sierra on Kansas Taxes
-Lesson: 01 of 01
+Lesson: 01 of 02
 Status: Published
 Runtime: about 8 minutes
 Image: 01-one-post-one-phone-one-day.png
