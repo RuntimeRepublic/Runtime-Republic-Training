@@ -4,10 +4,10 @@
 
 Course: Calling Bravo Sierra on Kansas Taxes
 Lesson: 01 of 01
-Status: Approved
+Status: Published
 Runtime: about 8 minutes
 Image: 01-one-post-one-phone-one-day.png
-Podcast: Not recorded
+Podcast: Recorded 2026-12-19 · https://open.spotify.com/episode/2UxWbQcgPK9GzHlk4E9Fmh
 Video: YouTube https://youtu.be/nCCodZ4iNB4
 Sources: [AGCL-Control-Documents](https://github.com/RuntimeRepublic/AGCL-Control-Documents)
 Approved by: James A. Hodges, 2026-12-19
