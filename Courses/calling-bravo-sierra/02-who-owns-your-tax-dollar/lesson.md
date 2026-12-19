@@ -4,11 +4,11 @@
 
 Course: Calling Bravo Sierra on Kansas Taxes
 Lesson: 02 of 02
-Status: Approved
+Status: Published
 Runtime: about 4 minutes
 Image: 02-who-owns-your-tax-dollar.png
-Podcast: none
-Video: none
+Podcast: Recorded 2026-12-19 · https://open.spotify.com/episode/2t6v0BlbOiMAkCTi1cspaD
+Video: YouTube https://youtu.be/hCGc996X9Us
 Sources: [AGCL-Control-Documents](https://github.com/RuntimeRepublic/AGCL-Control-Documents)
 Approved by: James A. Hodges, 2026-12-19
 License: CC BY 4.0
