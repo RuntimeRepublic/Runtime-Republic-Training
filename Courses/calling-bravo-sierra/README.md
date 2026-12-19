@@ -1,6 +1,6 @@
 # Calling Bravo Sierra on Kansas Taxes
 
-Status: 1 lesson in Review
+Status: 1 lesson Approved
 
 Amateurs against the pros. A series on Kansas tax deals, building to one uniform sales tax. Each
 part shows one weak point of the amateur taxpayer and the team that fixes it.
@@ -10,7 +10,7 @@ Control documents remain the authority.
 
 | # | Lesson | Status | Image |
 |---|---|---|---|
-| 01 | [One Post, One Phone, One Day](01-one-post-one-phone-one-day/lesson.md) | Review | Done |
+| 01 | [One Post, One Phone, One Day](01-one-post-one-phone-one-day/lesson.md) | Approved | Done |
 
 ---
 
