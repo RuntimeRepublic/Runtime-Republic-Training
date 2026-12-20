@@ -4,11 +4,11 @@
 
 Course: Calling Bravo Sierra on Kansas Taxes
 Lesson: 03 of 03
-Status: Approved
+Status: Published
 Runtime: about 5 minutes
 Image: 03-the-billion-dollar-confession.png
-Podcast: none
-Video: none
+Podcast: Recorded 2026-12-19 · https://open.spotify.com/episode/2tzvuxCkW2Va1hZI974Ywv
+Video: YouTube https://youtu.be/6i_0U9BJ0DM
 Sources: [AGCL-Control-Documents](https://github.com/RuntimeRepublic/AGCL-Control-Documents)
 Approved by: James A. Hodges, 2026-12-19
 License: CC BY 4.0
