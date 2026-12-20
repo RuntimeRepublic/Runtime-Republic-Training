@@ -1,9 +1,9 @@
 CONTROL 05 — Lesson Standard & Approval Workflow
 
-Version: 1.5
-Date: 2026-12-11
+Version: 1.6
+Date: 2026-12-20
 Status: Draft — pending Human Engineer approval
-Change: 1.5 requires a Spotify podcast episode and a YouTube video before a lesson is Published, adds a `Video:` header line, and plans Rumble as a later step (§3, §4, §7), at the Human Engineer's request. 1.4 adds a required `Disclaimer:` header line (§3, §7) at the Human Engineer's request. 1.3 keeps images in `Images/<course>/` instead of the lesson folder (§3, §5, §7). 1.2 offers three lesson lengths per series: Short, Standard and Long (§6), at the Human Engineer's request. 1.1 showed the supporting image at the top of the lesson page (§3, §5, §7).
+Change: 1.6 states that a Short may stand alone without a lesson, essay or image (§2), at the Human Engineer's request. 1.5 requires a Spotify podcast episode and a YouTube video before a lesson is Published, adds a `Video:` header line, and plans Rumble as a later step (§3, §4, §7), at the Human Engineer's request. 1.4 adds a required `Disclaimer:` header line (§3, §7) at the Human Engineer's request. 1.3 keeps images in `Images/<course>/` instead of the lesson folder (§3, §5, §7). 1.2 offers three lesson lengths per series: Short, Standard and Long (§6), at the Human Engineer's request. 1.1 showed the supporting image at the top of the lesson page (§3, §5, §7).
 Project: Runtime-Republic Training
 
 ---
@@ -20,6 +20,11 @@ passes through from first draft to published podcast and video.
 A lesson is written once and delivered many ways. The approved essay is the single
 source: the podcast reads it exactly, word for word. Lessons teach the frameworks;
 they never set framework rules (CONTROL 01 §6).
+
+A Short (a vertical video of 16 to 90 seconds) is not a lesson. It may stand alone as a single
+message, with no essay, lesson page or supporting image. Its facts still need a source, and the
+Human Engineer still approves it before it is published. Short production steps live in
+`docs/workflow.md` in the runtime-republic-videos repository.
 
 ---
 
