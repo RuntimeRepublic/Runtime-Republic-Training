@@ -4,7 +4,7 @@ Supporting list for [The Billion-Dollar Confession](lesson.md).
 
 These are the Kansas legislators serving in 2027 who voted on any bill named in the episode. The same names roll in the credits at the end of the video.
 
-**Read this first.** The 2022 bill, HB 2237, was a package of several housing and development bills. A yes was a vote for the whole package, not only the housing credit. The 2025 bill, HB 2289, also changed a second housing credit. SB 98 also created a Route 66 license plate. Members of both parties voted on both sides. This list reports votes. It does not support or oppose anyone for office.
+**Read this first.** The 2022 bill, HB 2237, was a package of several housing and development bills. A yes was a vote for the whole package, not only the housing credit. The 2025 bill, HB 2289, also changed a second housing credit. HB 2289 and SB 98 both started as license plate bills; on April 11, 2025, the plate language was removed from each. Members of both parties voted on both sides. This list reports votes. It does not support or oppose anyone for office.
 
 ### The governors
 
