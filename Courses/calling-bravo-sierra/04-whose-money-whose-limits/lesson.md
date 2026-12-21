@@ -4,11 +4,11 @@
 
 Course: Calling Bravo Sierra on Kansas Taxes
 Lesson: 04 of 04
-Status: Approved
+Status: Published
 Runtime: about 14 minutes
 Image: 04-whose-money-whose-limits.png
-Podcast: Pending
-Video: Pending
+Podcast: Recorded 2026-12-20 · https://open.spotify.com/episode/2xfe8ASLwfiQb3uxsrfJJf
+Video: YouTube https://youtu.be/FRktrD1bayA
 Sources: [AGCL-Control-Documents](https://github.com/RuntimeRepublic/AGCL-Control-Documents); Legislative Post Audit L-25-018 (September 2025); conference committee briefs for HB 2289 and SB 98 (April 11, 2025); Reno County Resolution 2026-12; Hutch Post (June 25, 2026); Hutchinson Tribune (June 24, 2026); KCUR (February 2025)
 Approved by: James A. Hodges, 2026-12-20
 License: CC BY 4.0
