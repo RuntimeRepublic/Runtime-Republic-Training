@@ -3,7 +3,7 @@
 ![Who Owns Your Tax Dollar?](../../../Images/calling-bravo-sierra/02-who-owns-your-tax-dollar.png)
 
 Course: Calling Bravo Sierra on Kansas Taxes
-Lesson: 02 of 03
+Lesson: 02 of 04
 Status: Published
 Runtime: about 4 minutes
 Image: 02-who-owns-your-tax-dollar.png

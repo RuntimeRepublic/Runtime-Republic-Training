@@ -3,7 +3,7 @@
 ![The Billion-Dollar Confession](../../../Images/calling-bravo-sierra/03-the-billion-dollar-confession.png)
 
 Course: Calling Bravo Sierra on Kansas Taxes
-Lesson: 03 of 03
+Lesson: 03 of 04
 Status: Published
 Runtime: about 5 minutes
 Image: 03-the-billion-dollar-confession.png
