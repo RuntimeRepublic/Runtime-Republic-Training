@@ -8,7 +8,7 @@ Status: Approved
 Runtime: about 6 minutes (video 4:39)
 Image: 01-watch-your-legislature.png
 Podcast: not yet recorded
-Video: not yet uploaded
+Video: YouTube https://youtu.be/fG4Ma21ju-Q
 Sources: listed at the end; claims checked by Claude and Grok (runtime-republic-videos episodes/017-eagle-eyes/facts-for-grok.md)
 AI: drafted with Claude (Anthropic) from James's script and words; video narration by an ElevenLabs AI voice
 Approved by: James A. Hodges, 2026-12-30
