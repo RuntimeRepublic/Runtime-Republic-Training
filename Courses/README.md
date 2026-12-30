@@ -23,6 +23,7 @@ Choose a series below, then follow its essays in reading order. Each essay ends 
 | [Lean Civics Shorts](lean-civics-shorts/README.md) | 6 scripts in Draft | Under-three-minute vertical cartoon Shorts for YouTube and Facebook: the Lean Civics Challenge, then one Every Dollar in the Open story read by one narrator |
 | [Agentic Puritan Revival](agentic-puritan-revival/README.md) | 6 lessons Approved | The Puritan measure of liberty, escape from elite capture of a fixed written standard, applied to Kansas taxes, communism, establishment Republicans, the Kansas Republican Party, and Salem beside the Soviet show trials |
 | [Calling Bravo Sierra on Kansas Taxes](calling-bravo-sierra/README.md) | 3 lessons Published | Amateurs against the pros: how one Facebook post about Kansas tax deals became a checked series, and the method to copy it |
+| [Eagle Eyes](eagle-eyes/README.md) | 1 lesson Approved | Watch your legislature, Congress and local boards between elections: twelve questions, teams of one human and one AI, door hangers and The Watch |
 | [AGCL — Node-Based Liberty Framework](agcl-nblf/README.md) | 1 lesson Approved | The American Gold Contract for Liberty |
 | [NBBF — Node-Based Budget Framework](nbbf/README.md) | Planned | Node-scoped budgeting, authority boundaries, exit and sunset rules |
 | [NBEF — Node-Based Education Framework](nbef/README.md) | Planned | The Node-Based Education Framework |
